@@ -1,0 +1,9 @@
+{
+  "name": "property-bros-210-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Property Bros 210 lawn care and pressure washing website",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

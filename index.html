@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07120a">
+  <meta name="description" content="Property Bros 210 lawn care and pressure washing in San Antonio, Texas.">
+  <title>Property Bros 210 | Lawn Care & Pressure Washing</title>
+  <link rel="icon" href="assets/property-bros-210.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Property Bros 210 home">
+        <img id="brand-logo" src="assets/property-bros-210.png" alt="Property Bros">
+        <span class="brand-number">210</span>
+      </a>
+      <nav class="business-tabs" aria-label="Choose a service">
+        <button class="business-tab active" data-business="lawn" aria-pressed="true">Lawn Care</button>
+        <button class="business-tab" data-business="wash" aria-pressed="false">Pressure Washing</button>
+      </nav>
+    </div>
+    <nav class="section-nav wrap" aria-label="Page sections">
+      <a href="#services">Services</a><a href="#story">Our story</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow" id="hero-eyebrow">Local lawn care · San Antonio, TX</div>
+          <h1 id="hero-title">Fresh cuts.<br><em>Big goals.</em></h1>
+          <p id="hero-intro">We’re Mow Bros 210 — two friends building a local lawn care business one yard at a time. We show up, work hard, and treat every property with care.</p>
+          <div class="hero-actions"><a class="button" href="#services">Explore services <span aria-hidden="true">↓</span></a><a class="button button-outline" href="#story">Meet the Mow Bros</a></div>
+        </div>
+        <div class="hero-art"><img class="hero-logo" id="hero-logo" src="assets/mow-bros-210.png" alt="Mow Bros 210 logo"><div class="hero-caption" id="hero-caption">210 · Grass Cutting · San Antonio</div></div>
+      </div>
+    </section>
+
+    <div class="trustbar"><div class="wrap trust-grid"><div><span>✦</span> Friendly neighborhood service</div><div><span>✦</span> Price agreed before work</div><div><span>✦</span> Two friends building something real</div></div></div>
+
+    <section class="section services" id="services">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker" id="service-kicker">What we can help with</div><h2 id="service-title">Simple services.<br>Cleaner yards.</h2><p id="service-intro">Starting prices for maintained yards. Every property is different, so we’ll confirm the details and price before beginning.</p></div>
+        <div class="service-grid" id="service-grid"></div>
+        <p class="service-footnote" id="service-note">Prices are starting prices. Extra work or heavy overgrowth may cost more; final price is confirmed before work begins.</p>
+      </div>
+    </section>
+
+    <section class="section story" id="story">
+      <div class="wrap about-grid">
+        <div class="about-mark"><img id="about-logo" src="assets/mow-bros-210.png" alt="Mow Bros 210 logo"><p id="about-tagline">LOCAL LAWN CARE. BIG GOALS.</p></div>
+        <div class="about-copy"><div class="kicker">Our story</div><h2 id="story-title">Starting small.<br>Working hard.</h2><p id="story-one">We’re two friends with a big goal: build a local lawn care business by showing up, putting in effort, and treating people’s yards with respect.</p><p id="story-two">We want to keep things simple, be clear about the work, and agree on the price before we start.</p><div class="values"><div class="value"><b>Respect first</b><span>We’ll listen to what you need and confirm the job before we start.</span></div><div class="value"><b>Clear pricing</b><span>No surprises. We’ll agree on the price before work begins.</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews"><div class="wrap review-layout"><div><div class="kicker">Customer reviews</div><h2 id="reviews-title">Neighbors’ words<br>matter most.</h2><p class="muted" id="reviews-intro">Reviews you submit appear right away in this section for the selected service. Please don’t include private contact details.</p><div id="review-list" class="review-list" aria-live="polite"></div></div><form id="review-form" class="review-form"><h3>Leave a review</h3><label>Display name<input name="name" autocomplete="nickname" maxlength="40" placeholder="First name or initials" required></label><label>Rating<select name="rating" required><option value="">Choose a rating</option><option value="5">★★★★★ — Great</option><option value="4">★★★★ — Good</option><option value="3">★★★ — Okay</option><option value="2">★★ — Not great</option><option value="1">★ — Poor</option></select></label><label>Your review<textarea name="text" rows="4" maxlength="500" placeholder="Tell us about your experience" required></textarea></label><label class="consent"><input name="consent" type="checkbox" required><span>I understand my display name and review will be visible publicly.</span></label><button class="button" type="submit">Post review <span aria-hidden="true">↗</span></button><p class="form-note" id="review-message">Reviews are shown as soon as submitted. They’re shared publicly on this website.</p></form></div></section>
+
+    <section class="final" id="contact"><div class="wrap"><div class="kicker">Contact</div><h2 id="contact-title">Let’s talk lawn care.</h2><p id="contact-intro">Ask a parent or guardian to add a business contact method here before the website is published.</p><div class="contact-card"><b>Business contact details</b><span>Public business contact information will be added here with a parent or guardian’s help.</span></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap footer-row"><div class="footer-brand">PROPERTY BROS <span>210</span></div><div>San Antonio, Texas · <span id="footer-service">Lawn Care</span></div><div>© <span id="year"></span> Property Bros 210</div></div><div class="wrap smallprint" id="pricing-source">Pressure-washing estimates are planning ranges based on <a href="https://www.pressurewashprofessionals.com/pressure-washing-cost/texas/san-antonio" target="_blank" rel="noreferrer">published San Antonio customer price estimates</a>. Confirm equipment, scope, and prices with a parent or guardian before offering a service.</div></footer>
+</body>
+</html>
